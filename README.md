@@ -1,138 +1,52 @@
-# IBM Data Analyst Capstone Project
+# IBM Data Analyst Capstone | Developer Technology Preferences
 
-## Overview
+**MySQL led reported database use, while PostgreSQL led preferences for the following year.** I analyzed a historical subset of the Stack Overflow Developer Survey to see where developers’ technology preferences differed from what they already used.
 
-This project focuses on analyzing multiple datasets to uncover trends in emerging technologies. The goal is to derive actionable insights from the data that can inform decisions and strategies related to technology skills and industry demands.
+[Current usage dashboard](Module%205%20Dashboard/Current%20Technology%20Usage_P.pdf) · [Future preferences dashboard](Module%205%20Dashboard/Future%20Technology%20Trend_P.pdf) · [Demographics dashboard](Module%205%20Dashboard/Demographics_P.pdf)
 
----
+## Key findings
 
-## Modules
+| Technology | Most reported current use | Most selected for the following year |
+| --- | --- | --- |
+| Programming language | JavaScript (8,687) | JavaScript (6,630) |
+| Database | MySQL (5,469) | PostgreSQL (4,328) |
+| Platform | Linux (5,811) | Linux (5,865), closely followed by Docker (5,804) |
+| Web framework | jQuery (4,629) | React.js (4,714) |
 
-### Module 1: Data Collection
+Counts are distinct respondents per technology and survey field, verified against the [normalized survey CSV](Module%205%20Dashboard/m5_survey_data_technologies_normalised.csv). Respondents could select multiple technologies. The results describe the project's historical survey sample and its stated preferences.
 
-In this module, we gather data related to technology skills that are currently in demand from various sources.
+**What the comparison shows:** MySQL led reported database use, while PostgreSQL led the desired database selections. A training team using this historical sample could use that difference to identify a topic for follow-up research.
 
-**Sources:**
-- Job Postings
-- Blog Posts
-- Surveys
+## What I built
 
-**Methods:**
-- **Collecting Data Using APIs**: Utilizing application programming interfaces to collect structured data.
-- **Collecting Data Using Web Scraping**: Extracting data from web pages for analysis.
+I cleaned survey data in Python, explored distributions and relationships using Python and SQL, and built three Cognos dashboard views covering current technology usage, future preferences, and respondent demographics.
 
-### Module 2: Data Wrangling
+## Dashboard screenshots
 
-Prepare the collected data for analysis by cleaning and organizing it using various data wrangling techniques.
+### Current technology usage
 
-**Tasks:**
-- **Finding and Handling Missing Values**
-  - Determine and address missing values.
-- **Finding and Removing Duplicates**
-  - Identify and eliminate duplicate entries.
-- **Normalizing Data**
-  - Standardize data formats for consistency.
+![Cognos dashboard for current technology usage](Images/Current_Technology.png)
 
-### Module 3: Exploratory Data Analysis (EDA)
+The original dashboard export includes charts that appear to sum respondent IDs. Use the distinct-respondent counts above for the technology rankings.
 
-Analyze the data to uncover patterns, trends, and insights. Key focus areas include:
+### Future technology preferences
 
-- **Top Programming Languages in Demand**
-- **Top Database Skills in Demand**
-- **Most Popular Integrated Development Environments (IDEs)**
-- **Demographic Data** (e.g., gender and age distribution of developers)
+![Cognos dashboard for future technology preferences](Images/Future_Technology.jpg)
 
-**Tasks:**
-- Plot a distribution curve, and histogram.
-- Find the median, and outliers of particular columns.
-- Compute the Inter Quartile Range.
-- Find out the upper and lower bounds, and find correlations between numerical columns.
-- Create a new dataframe.
+### Respondent demographics
 
-**Techniques:**
-- **Distribution Analysis**
-- **Outlier Detection**
-- **Correlation Analysis**
+![Cognos dashboard for survey respondent demographics](Images/Demographic.jpg)
 
-### Module 4: Data Visualization
+## Project files
 
-Create visual representations of the data to effectively communicate findings. Choose the appropriate type of visualization based on the data.
+| Stage | What to open |
+| --- | --- |
+| Data collection exercises | [Job postings API notebook](Module%201%20Data%20Collection%20/Collecting_Jobs_data_Using_API-Questions.ipynb) and [web scraping notebook](Module%201%20Data%20Collection%20/Web-Scraping-Lab.ipynb) |
+| Survey data preparation | [Data wrangling notebook](Module%202%20Data%20Wrangling%20/M2DataWrangling-lab.ipynb) |
+| Exploratory analysis | [EDA notebook](Module%203%20ExploratoryDataAnalysis/M3ExploratoryDataAnalysis-lab.ipynb) |
+| Data visualization | [Visualization notebook](Module%204%20Data%20Visualization%20/M4DataVisualization-lab.ipynb) |
+| Presentation | [Original capstone slides](Module%206%20Presentation%20/Final-capstone-story.pdf), which include draft statements and template placeholders |
 
-**Types of Visualization:**
-- **Relationship**: Illustrate connections between variables.
-- **Composition**: Show parts of a whole.
-- **Comparison**: Contrast different data points.
+The API and web scraping exercises use separate inputs. The technology rankings come from the developer survey.
 
-Use Cognos to develop interactive dashboards that enable dynamic data exploration and presentation.
-
-### Module 5: Dashboard Creation
-
-Design and build interactive dashboards to visualize data insights in a user-friendly manner.
-
-#### Dashboard Components
-
-##### A. Current Technology Usage Tab
-
-- **Top 10 Languages**
-  - **Description:** Visualize the top 10 programming languages that respondents have worked with.
-  - **Data Field:** `LanguageHaveWorkedWith`
-
-- **Top 10 Databases**
-  - **Description:** Visualize the top 10 databases that respondents have worked with.
-  - **Data Field:** `DatabaseHaveWorkedWith`
-
-- **Platforms**
-  - **Description:** Visualize the different platforms respondents have worked with.
-  - **Data Field:** `PlatformHaveWorkedWith`
-
-- **Top 10 Web Frameworks**
-  - **Description:** Visualize the top 10 web frameworks that respondents have worked with.
-  - **Data Field:** `WebframeHaveWorkedWith`
-
-  ![Current Technologies](Images/Current_Technology.png)
-
-##### B. Future Technology Trends Tab
-
-- **Top 10 Languages Desired for the Next Year**
-  - **Description:** Visualize the top 10 programming languages respondents desire to learn next year.
-  - **Data Field:** `LanguageWantToWorkWith`
-
-- **Top 10 Databases Desired for the Next Year**
-  - **Description:** Visualize the top 10 databases respondents desire to learn next year.
-  - **Data Field:** `DatabaseWantToWorkWith`
-
-- **Desired Platforms for the Next Year**
-  - **Description:** Visualize the platforms respondents desire to work with next year.
-  - **Data Field:** `PlatformWantToWorkWith`
-
-- **Top 10 Web Frameworks Desired for the Next Year**
-  - **Description:** Visualize the top 10 web frameworks respondents desire to learn next year.
-  - **Data Field:** `WebframeWantToWorkWith`
-
-  ![Future Technologies](Images/Future_Technology.jpg)
-
-##### C. Demographics Tab
-
-- **Respondent Count by Gender**
-  - **Description:** Visualize the number of respondents classified by gender.
-  - **Data Field:** `Gender`
-
-- **Respondent Count for Countries**
-  - **Description:** Visualize the number of respondents from different countries.
-  - **Data Field:** `Country`
-
-- **Respondent Count by Age**
-  - **Description:** Visualize the number of respondents in different age groups.
-  - **Data Field:** `Age`
-
-- **Respondent Count by Gender and Classified by Education Level**
-  - **Description:** Visualize respondents classified by gender and further categorized by their education level.
-  - **Data Fields:** `Gender`, `EdLevel`
-
-  ![Demographic](Images/Demographic.jpg)
-
-### Module 6: Presentation of Findings
-
-Compile the results and insights into a final presentation to showcase your analysis and recommendations.
-
----
+**Abdulmajeed Abdulraheem**
