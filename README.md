@@ -1,10 +1,12 @@
 # IBM Data Analyst Capstone | Developer Technology Preferences
 
-**MySQL led reported database use, while PostgreSQL led preferences for the following year.** I analyzed a historical subset of the Stack Overflow Developer Survey to see where developers’ technology preferences differed from what they already used.
+I built a Python, SQL, and IBM Cognos capstone to compare the technologies developers used with those they wanted to use the following year. I cleaned and explored survey data, built three dashboards, and checked the technology rankings by counting distinct respondents. The comparison helps training teams identify topics to investigate.
 
 [Current usage dashboard](Module%205%20Dashboard/Current%20Technology%20Usage_P.pdf) · [Future preferences dashboard](Module%205%20Dashboard/Future%20Technology%20Trend_P.pdf) · [Demographics dashboard](Module%205%20Dashboard/Demographics_P.pdf)
 
-## Key findings
+## What I found
+
+![Leading technologies by distinct respondents in the historical survey](Images/verified-technology-leaders.svg)
 
 | Technology | Most reported current use | Most selected for the following year |
 | --- | --- | --- |
@@ -13,9 +15,13 @@
 | Platform | Linux (5,811) | Linux (5,865), closely followed by Docker (5,804) |
 | Web framework | jQuery (4,629) | React.js (4,714) |
 
+## How I verified it
+
 Counts are distinct respondents per technology and survey field, verified against the [normalized survey CSV](Module%205%20Dashboard/m5_survey_data_technologies_normalised.csv). Respondents could select multiple technologies. The results describe the project's historical survey sample and its stated preferences.
 
-**What the comparison shows:** MySQL led reported database use, while PostgreSQL led the desired database selections. A training team using this historical sample could use that difference to identify a topic for follow-up research.
+## What action this supports
+
+Prioritize PostgreSQL and React.js for follow-up research when assessing training demand. Compare the survey patterns with current learner needs and job requirements before setting a curriculum.
 
 ## What I built
 
