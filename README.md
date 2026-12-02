@@ -10,10 +10,10 @@ I built a Python, SQL, and IBM Cognos capstone to compare the technologies devel
 
 | Technology | Most reported current use | Most selected for the following year |
 | --- | --- | --- |
-| Programming language | JavaScript (8,687) | JavaScript (6,630) |
-| Database | MySQL (5,469) | PostgreSQL (4,328) |
-| Platform | Linux (5,811) | Linux (5,865), closely followed by Docker (5,804) |
-| Web framework | jQuery (4,629) | React.js (4,714) |
+| Programming language | JavaScript (**8,687**) | JavaScript (**6,630**) |
+| Database | MySQL (**5,469**) | PostgreSQL (**4,328**) |
+| Platform | Linux (**5,811**) | Linux (**5,865**), closely followed by Docker (**5,804**) |
+| Web framework | jQuery (**4,629**) | React.js (**4,714**) |
 
 ## How I verified it
 
