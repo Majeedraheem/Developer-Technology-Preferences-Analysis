@@ -29,15 +29,15 @@ I cleaned survey data in Python, explored distributions and relationships using 
 
 ## Original Cognos dashboard views
 
-The first two exports are displayed in shades of purple. These views preserve the original chart types, layout, and labels. Use the distinct-respondent rankings above for verified technology counts because some panels in the original current-use export appear to sum respondent IDs.
+The first two exports are displayed in shades of green. These views preserve the original chart types, layout, and labels. Use the distinct-respondent rankings above for verified technology counts because some panels in the original current-use export appear to sum respondent IDs.
 
 ### Current technology usage
 
-![Original current technology usage Cognos dashboard in purple](Images/current-cognos-purple.svg)
+![Original current technology usage Cognos dashboard in green](Images/current-cognos-purple.svg)
 
 ### Future technology preferences
 
-![Original future technology preferences Cognos dashboard in purple](Images/future-cognos-purple.svg)
+![Original future technology preferences Cognos dashboard in green](Images/future-cognos-purple.svg)
 
 ### Respondent demographics
 
