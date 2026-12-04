@@ -29,7 +29,9 @@ I cleaned survey data in Python, explored distributions and relationships using 
 
 ## Technology rankings by distinct respondent
 
-Dark blue marks the leader in each category. Lighter blue shows the other four entries. All bars use the same scale, and labels show the exact counts.
+**MySQL led current database use (5,469 respondents), while PostgreSQL led future database interest (4,328 respondents).**
+
+Dark purple marks the leader in each category. Light purple shows the other four entries. All bars use the same scale, and labels show the exact counts.
 
 ### Current technology usage
 
