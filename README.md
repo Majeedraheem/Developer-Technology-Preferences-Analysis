@@ -45,6 +45,8 @@ The first two exports are displayed in shades of green. These views preserve the
 
 [Original current-use image](Images/Current_Technology.png) · [Original future-preferences image](Images/Future_Technology.jpg)
 
+To regenerate the green README previews from the original exports, install Pillow and run `python scripts/build_cognos_previews.py` from the repository root. The Cognos exports supply the dashboard layout and chart types.
+
 ## Project files
 
 | Stage | What to open |
