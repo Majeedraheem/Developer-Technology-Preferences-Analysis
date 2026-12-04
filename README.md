@@ -27,21 +27,23 @@ Prioritize PostgreSQL and React.js for follow-up research when assessing trainin
 
 I cleaned survey data in Python, explored distributions and relationships using Python and SQL, and built three Cognos dashboard views covering current technology usage, future preferences, and respondent demographics.
 
-## Dashboard screenshots
+## Technology rankings by distinct respondent
+
+Dark blue marks the leader in each category. Lighter blue shows the other four entries. All bars use the same scale, and labels show the exact counts.
 
 ### Current technology usage
 
-![Cognos dashboard for current technology usage](Images/Current_Technology.png)
-
-The original dashboard export includes charts that appear to sum respondent IDs. Use the distinct-respondent counts above for the technology rankings.
+![Top five technologies currently used in each category](Images/current-technology-ranked.svg)
 
 ### Future technology preferences
 
-![Cognos dashboard for future technology preferences](Images/Future_Technology.jpg)
+![Top five technologies respondents wanted to use next in each category](Images/future-technology-ranked.svg)
 
-### Respondent demographics
+### Original Cognos exports
 
-![Cognos dashboard for survey respondent demographics](Images/Demographic.jpg)
+[Current technology screenshot](Images/Current_Technology.png) · [Future preferences screenshot](Images/Future_Technology.jpg) · [Respondent demographics screenshot](Images/Demographic.jpg)
+
+Some charts in the original current-use export appear to sum respondent IDs. The rankings above count distinct respondents for each technology and survey field.
 
 ## Project files
 
