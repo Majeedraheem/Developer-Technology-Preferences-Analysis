@@ -27,25 +27,23 @@ Prioritize PostgreSQL and React.js for follow-up research when assessing trainin
 
 I cleaned survey data in Python, explored distributions and relationships using Python and SQL, and built three Cognos dashboard views covering current technology usage, future preferences, and respondent demographics.
 
-## Technology rankings by distinct respondent
+## Original Cognos dashboard views
 
-**MySQL led current database use (5,469 respondents), while PostgreSQL led future database interest (4,328 respondents).**
-
-Dark purple marks the leader in each category. Light purple shows the other four entries. All bars use the same scale, and labels show the exact counts.
+The first two exports are displayed in shades of purple. These views preserve the original chart types, layout, and labels. Use the distinct-respondent rankings above for verified technology counts because some panels in the original current-use export appear to sum respondent IDs.
 
 ### Current technology usage
 
-![Top five technologies currently used in each category](Images/current-technology-ranked.svg)
+![Original current technology usage Cognos dashboard in purple](Images/current-cognos-purple.svg)
 
 ### Future technology preferences
 
-![Top five technologies respondents wanted to use next in each category](Images/future-technology-ranked.svg)
+![Original future technology preferences Cognos dashboard in purple](Images/future-cognos-purple.svg)
 
-### Original Cognos exports
+### Respondent demographics
 
-[Current technology screenshot](Images/Current_Technology.png) · [Future preferences screenshot](Images/Future_Technology.jpg) · [Respondent demographics screenshot](Images/Demographic.jpg)
+![Original Cognos demographics dashboard](Images/Demographic.jpg)
 
-Some charts in the original current-use export appear to sum respondent IDs. The rankings above count distinct respondents for each technology and survey field.
+[Original current-use image](Images/Current_Technology.png) · [Original future-preferences image](Images/Future_Technology.jpg)
 
 ## Project files
 
